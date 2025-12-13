@@ -1,0 +1,2 @@
+Repositório destinado à centralização de procedimentos, fluxos, padrões técnicos e soluções aplicadas pelo suporte técnico de Nível 2 (NR2) e Nível 3 (NR3).
+Tem como objetivo padronizar o processo, reduzir tempo de execução, apoiar a resolução de incidentes complexos e preservar o conhecimento técnico do time.
