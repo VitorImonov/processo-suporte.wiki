@@ -1,1 +1,0 @@
-Wiki destinada ao processo de Suporte Técnico
