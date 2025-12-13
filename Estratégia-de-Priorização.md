@@ -1,4 +1,4 @@
-# 📊 Sistema de Priorização de Chamados
+# Sistema de Priorização de Chamados
 
 ## Visão Geral
 
@@ -12,7 +12,7 @@ O objetivo é garantir um processo de priorização **objetivo, previsível e pa
 
 ---
 
-## 🎯 Objetivo do Score
+## Objetivo do Score
 
 - Ordenar chamados de forma objetiva  
 - Apoiar a tomada de decisão técnica  
@@ -23,7 +23,7 @@ O objetivo é garantir um processo de priorização **objetivo, previsível e pa
 
 ---
 
-## 🧮 Cálculo do Score
+## Cálculo do Score
 
 O score final é obtido pela soma ponderada dos critérios:
 
@@ -38,7 +38,7 @@ O score final é obtido pela soma ponderada dos critérios:
 
 ---
 
-## ⏱️ Urgência (Peso 0.2)
+## Urgência (Peso 0.2)
 
 Representa o prazo estimado ou o tempo de espera do chamado.
 
@@ -59,7 +59,7 @@ Representa o prazo estimado ou o tempo de espera do chamado.
 
 ---
 
-## 🧩 Complexidade (Peso 0.5)
+## Complexidade (Peso 0.5)
 
 Indica o esforço técnico necessário para resolver o chamado.
 
@@ -75,7 +75,7 @@ Indica o esforço técnico necessário para resolver o chamado.
 
 ---
 
-## ⚠️ Gravidade (Peso 0.3)
+## Gravidade (Peso 0.3)
 
 Avalia o impacto do problema no sistema ou no negócio.
 
@@ -86,7 +86,7 @@ Avalia o impacto do problema no sistema ou no negócio.
 
 ---
 
-## 📌 Exemplos de Score
+## Exemplos de Score
 
 | Chamado | Urgência | Complexidade | Gravidade | Score |
 |--------:|----------:|-------------:|----------:|------:|
@@ -100,7 +100,7 @@ Chamados com **score mais alto** devem ser priorizados.
 
 ---
 
-## ♾️ Casos Especiais (Prioridade Máxima)
+## Casos Especiais (Prioridade Máxima)
 
 Alguns chamados podem receber **prioridade máxima (∞)**, não seguindo o cálculo padrão, como por exemplo:
 
