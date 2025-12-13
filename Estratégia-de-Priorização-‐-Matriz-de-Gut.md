@@ -1,4 +1,5 @@
 # Sistema de Priorização de Chamados
+(Charles H. Kepner e Benjamin B. Tregoe)
 
 ## Visão Geral
 
