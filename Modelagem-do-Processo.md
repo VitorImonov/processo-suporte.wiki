@@ -10,7 +10,7 @@ Este documento descreve o fluxo padrão para análise, desenvolvimento, testes e
 
 ---
 
-## 🎯 Objetivo
+## Objetivo
 
 Padronizar o tratamento de chamados desde a abertura até a validação final, reduzindo retrabalho, riscos técnicos e falhas de comunicação entre atendimento e desenvolvimento.
 
@@ -30,7 +30,7 @@ O chamado deve ser criado pelo atendimento contendo, obrigatoriamente:
 
 ---
 
-## 🔍 2. Análise de Viabilidade Técnica
+## 2. Análise de Viabilidade Técnica
 
 Responsável: **Equipe Técnica**
 
@@ -39,8 +39,8 @@ Responsável: **Equipe Técnica**
 - Verificar soluções alternativas sem necessidade de customização  
 
 **Possíveis resultados:**
-- ✅ Demanda já atendida → retorno ao atendimento com orientação  
-- ➡️ Demanda não atendida → continuar análise  
+- Demanda já atendida → retorno ao atendimento com orientação  
+- Demanda não atendida → continuar análise  
 
 ---
 
@@ -50,35 +50,41 @@ Responsável: **Equipe Técnica**
 - Riscos técnicos ou estruturais  
 
 **Possíveis resultados:**
-- ❌ Não viável tecnicamente → retorno ao atendimento com justificativa  
-- ✅ Viável → continuar processo  
+- Não viável tecnicamente → retorno ao atendimento com justificativa  
+- Viável → continuar processo  
 
 ---
 
-### 2.3 Alinhamento de escopo
+
+### 2.4 Alinhamento de escopo
 - Validar se a solução proposta resolve a real necessidade do cliente  
 - Sugerir ajustes ou alternativas quando necessário  
 
 **Possíveis resultados:**
-- 🔄 Escopo não alinhado → ajuste e nova validação  
-- ✅ Escopo alinhado → seguir para execução  
+- Escopo não alinhado → ajuste e nova validação  
+- Escopo alinhado → seguir para execução  
 
 ---
 
-## 💾 3. Backup do Sistema
+### 2.3 Definição de Prazo
+- Estabelecer um prazo concreto para a execução do chamado
+- Deve ser definido em dias úteis
+- Deve ter pelo menos 3 dias de margem para a execução.
+
+## 3. Backup do Sistema
+--- 
 
 Antes de qualquer alteração:
 
 - Realizar backup completo dos arquivos do site  
 - O backup é **obrigatório**, independentemente do tamanho ou complexidade da alteração  
-- Registrar:
+- Registrar no chamado
   - Data e hora  
   - Responsável  
   - Local do backup  
-
 ---
 
-## 🧪 4. Definição e Execução de Casos de Teste
+## 4. Definição e Execução de Casos de Teste
 
 ### 4.1 Definição dos testes
 Os testes devem cobrir, no mínimo:
@@ -94,8 +100,8 @@ Os testes devem cobrir, no mínimo:
 - Registrar resultados e evidências  
 
 **Possíveis resultados:**
-- ❌ Testes reprovados → correção e nova execução  
-- ✅ Testes aprovados → seguir para validação  
+- Testes reprovados → correção e nova execução  
+- Testes aprovados → seguir para validação  
 
 ---
 
@@ -106,7 +112,7 @@ Os testes devem cobrir, no mínimo:
 
 ---
 
-## 📤 5. Envio para Validação do Atendimento
+## 5. Envio para Validação do Atendimento
 
 Após a aprovação dos testes, o chamado deve ser enviado ao atendimento contendo:
 
@@ -116,19 +122,19 @@ Após a aprovação dos testes, o chamado deve ser enviado ao atendimento conten
 
 ---
 
-## ✔️ 6. Validação do Atendimento
+## 6. Validação do Atendimento
 
 O atendimento valida a entrega conforme o cenário do cliente.
 
 **Possíveis resultados:**
-- ✅ Aprovado → chamado concluído  
-- ❌ Reprovado → retorno para ajustes conforme feedback  
+- Aprovado → chamado concluído  
+- Reprovado → retorno para ajustes conforme feedback  
 
 > Alterações de escopo podem exigir nova análise de viabilidade.
 
 ---
 
-## 🔚 7. Encerramento do Chamado
+## 7 .Encerramento do Chamado
 
 O chamado é encerrado somente após:
 
@@ -139,9 +145,9 @@ Todo o histórico deve permanecer documentado para consulta futura.
 
 ---
 
-## 📌 Considerações Gerais
+## Considerações Gerais
 
 - Reprovação também é uma entrega válida, desde que justificada  
 - Todo o processo deve ser rastreável  
-- A melhoria contínua do processo é responsabilidade de todos os envolvidos  
+- A melhoria contínua do processo é responsabilidade de todos os envolvidos.  
 
