@@ -1,6 +1,6 @@
 # Sistema de Priorização de Chamados
 (Charles H. Kepner e Benjamin B. Tregoe)
-
+Link para calculo automatico https://docs.google.com/spreadsheets/d/1B7EJRz3dzQFxaPQqAL2o9fZP8yg0mk0oxFBVsNsw-kY/edit?gid=0#gid=0
 ## Visão Geral
 
 Este sistema define a prioridade de atendimento dos chamados por meio de um **score ponderado**, calculado com base em três critérios principais:
