@@ -73,7 +73,6 @@ Responsável: **Equipe Técnica**
 
 ## 3. Backup do Sistema
 --- 
-
 Antes de qualquer alteração:
 
 - Realizar backup completo dos arquivos do site  
@@ -83,6 +82,12 @@ Antes de qualquer alteração:
   - Responsável  
   - Local do backup  
 ---
+
+## 4. Execução do Chamado
+--- 
+Os arquivos devem ser acessados através do software filezilla e editados pelo vscode.
+1 - Ideia, caso seja possivel devesse clonar o repositório realizar as alterações e enviar novamente o chamado
+2 - cASO
 
 ## 4. Definição e Execução de Casos de Teste
 
