@@ -62,4 +62,12 @@ Depois clique em conectar, o diretório raiz do servidor será aberto.
 
 Os arquivos estão na pasta _public_html_ ou _web_ dependendo da hospedagem
  
+---
 
+## Editor de Arquivos
+
+Pode ser necessário configurar qual software abre cada tipo de arquivo que será utilizado, para definir isso clique em editar > configurações > edição do arquivo a seguinte tela será aberta: 
+
+<img width="853" height="595" alt="image" src="https://github.com/user-attachments/assets/18144120-4f64-4fa7-8cb0-dd2fe5a1f5f8" />
+
+ 
