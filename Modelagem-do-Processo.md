@@ -89,7 +89,7 @@ O acesso aos arquivos pode ser realizado via FileZilla, e as edições devem ser
 
 No entanto, o uso direto do FileZilla para edição não é considerado uma boa prática. Sempre que viável, recomenda-se clonar o repositório do projeto, realizar as alterações em ambiente local e, ao concluir o chamado, submeter as atualizações diretamente pelo GitHub.
 
-As modificações devem ser realizadas em um ambiente local, utilizando o XAMPP para a criação de um servidor na própria máquina. Esta Wiki possui uma seção específica que descreve como configurar e utilizar o XAMPP. Consulte a página correspondente para mais detalhes.
+As modificações devem ser realizadas em um ambiente local, utilizando o XAMPP para a criação de um servidor na própria máquina. Esta Wiki possui uma seção específica que descreve como configurar e utilizar o XAMPP e também o FileZilla. Consulte a página correspondente para mais detalhes.
 
 ## 5. Definição e Execução de Casos de Teste
 
