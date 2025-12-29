@@ -60,6 +60,6 @@ Depois clique em conectar, o diretório raiz do servidor será aberto.
 
 <img width="874" height="410" alt="image" src="https://github.com/user-attachments/assets/590d8657-4ca0-436b-910a-ee2bd7dff587" />
 
-Os arquivos estão na pasta public_html 
+Os arquivos estão na pasta _public_html_  
  
 
