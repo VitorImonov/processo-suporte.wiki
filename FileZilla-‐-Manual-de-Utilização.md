@@ -1,7 +1,7 @@
 ## Acesso ao Servidor FTP
 
 Para acessar o servidor **FTP**, utilize as credenciais fornecidas pela **Locaweb**, conforme ilustrado nas imagens abaixo.  
-Preencha corretamente os campos **Host**, **Usuário** e **Senha** no cliente FTP (FileZilla). 
+Preencha corretamente os campos **Host**, **Usuário** e **Senha** no cliente FTP (FileZilla), a **Porta** não é necessária.
 
 ![Acesso FTP – Credenciais](https://github.com/user-attachments/assets/2c3f551a-38f8-4320-93b6-4e8a3b0d6b11)
 
