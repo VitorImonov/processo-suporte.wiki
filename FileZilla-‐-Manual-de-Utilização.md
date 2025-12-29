@@ -90,3 +90,12 @@ Depois de configurar, clique em **Conectar** e o diretório raiz do servidor ser
 > Isso configura o FileZilla para abrir arquivos do tipo especificado com o programa desejado, garantindo que o editor correto seja utilizado para cada extensão.
 
 <img width="905" height="542" alt="image" src="https://github.com/user-attachments/assets/696e385f-3781-4a25-b28c-839469809b74" />
+
+
+## Documentação Completa
+
+A documentação oficial do FileZilla, incluindo guias de uso rápido e instruções detalhadas, pode ser acessada no link abaixo:
+
+[Documentação do FileZilla – Guia Rápido](https://wiki.filezilla-project.org/Using#Quick_Guide)
+
+
