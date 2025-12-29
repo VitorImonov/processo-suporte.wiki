@@ -1,7 +1,7 @@
 ## Acesso ao Servidor FTP (Servidores Linux)
 
 Para acessar o servidor **FTP**, utilize as credenciais fornecidas pela **Locaweb**, conforme ilustrado nas imagens abaixo.  
-Preencha corretamente os campos **Host**, **Usuário** e **Senha** no cliente FTP (FileZilla), a **Porta** não é necessária.
+Preencha corretamente os campos **Host**, **Usuário** e **Senha** no cliente FTP (FileZilla). A **Porta** não precisa ser informada.
 
 ![Acesso FTP – Credenciais](https://github.com/user-attachments/assets/2c3f551a-38f8-4320-93b6-4e8a3b0d6b11)
 
@@ -33,14 +33,14 @@ Ao selecionar o protocolo **FTP**, estarão disponíveis as seguintes opções d
 Utiliza criptografia TLS quando o servidor oferece suporte.  
 Caso não esteja disponível, permite conexão sem criptografia.
 
-Opção intermediária, porém menos segura.
+> Opção intermediária, porém menos segura.
 
 ---
 
 ### Requer FTP sobre TLS explícito
 Exige criptografia TLS explícita para todas as conexões FTP, garantindo a proteção das credenciais e dos dados durante a transferência.
 
- **Opção recomendada ao utilizar FTP.**
+> **Opção recomendada ao utilizar FTP.**
 
 ---
 
@@ -53,27 +53,40 @@ Utiliza criptografia TLS desde o início da conexão, em uma porta dedicada.
 ### Usar somente FTP simples (inseguro)
 Realiza transferências sem criptografia, enviando credenciais e dados em texto puro.
 
-**Não recomendado por motivos de segurança.**
+> **Não recomendado por motivos de segurança.**
 
 ---
-Depois clique em conectar, o diretório raiz do servidor será aberto.
 
-<img width="874" height="410" alt="image" src="https://github.com/user-attachments/assets/590d8657-4ca0-436b-910a-ee2bd7dff587" />
+Depois de configurar, clique em **Conectar** e o diretório raiz do servidor será aberto.
 
-Os arquivos estão na pasta _public_html_ ou _web_ dependendo da hospedagem
- 
+![Diretório Raiz](https://github.com/user-attachments/assets/590d8657-4ca0-436b-910a-ee2bd7dff587)
+
+> Os arquivos estão localizados na pasta `_public_html_` ou `_web_`, dependendo da hospedagem.
+
 ---
 
 ## Editor de Arquivos
 
-### Definindo Software padrão de edição.
-Pode ser necessário configurar qual software abre cada tipo de arquivo que será utilizado, para definir isso clique em editar > configurações > edição do arquivo a seguinte tela será aberta: 
+### Definindo o software padrão de edição
+É necessário configurar qual programa abrirá cada tipo de arquivo. Para isso:
 
-<img width="853" height="595" alt="image" src="https://github.com/user-attachments/assets/18144120-4f64-4fa7-8cb0-dd2fe5a1f5f8" />
+1. Clique em **Editar > Configurações > Edição de Arquivo**.  
+2. Na tela que abrir, selecione **Usar Editor Personalizado** e defina o caminho do executável do programa que será o editor padrão.  
 
-Selecione Usar Editor Personalizado e defina o caminho correto. Depois escolha a opção "Usar as associações dos tipos de arquivos, se disponíveis".
-Isso define primeiro qual será o editor padrão para os arquivos, o principal a ser utilizado. Caso esse software não conseguir abrir o arquivo  
+> Isso garante que o FileZilla abrirá os arquivos com o editor definido antes de tentar qualquer outro programa.
+
+![Editor Personalizado](https://github.com/user-attachments/assets/18144120-4f64-4fa7-8cb0-dd2fe5a1f5f8)
+
+---
+
+### Especificando o editor por tipo de arquivo
+1. Ainda na tela anterior, selecione **Usar Associações de Tipos de Arquivo**.  
+2. No menu lateral, clique em **Associações dos Tipos de Arquivo**.  
+3. No campo de texto que surgir, insira o comando no seguinte formato:
+
+**Exemplo para arquivos PNG:**
 
 
+> Isso configura o FileZilla para abrir arquivos do tipo especificado com o programa desejado, garantindo que o editor correto seja utilizado para cada extensão.
 
- 
+![Associação de Tipos de Arquivo](https://github.com/user-attachments/assets/18144120-4f64-4fa7-8cb0-dd2fe5a1f5f8)
