@@ -82,11 +82,11 @@ Depois de configurar, clique em **Conectar** e o diretório raiz do servidor ser
 ### Especificando o editor por tipo de arquivo
 1. Ainda na tela anterior, selecione **Usar Associações de Tipos de Arquivo**.  
 2. No menu lateral, clique em **Associações dos Tipos de Arquivo**.  
-3. No campo de texto que surgir, insira o comando no seguinte formato:
+3. No campo de texto que surgir, insira o comando no seguinte formato: tipo "caminho" -open
 
 **Exemplo para arquivos PNG:**
 
 
 > Isso configura o FileZilla para abrir arquivos do tipo especificado com o programa desejado, garantindo que o editor correto seja utilizado para cada extensão.
 
-![Associação de Tipos de Arquivo](https://github.com/user-attachments/assets/18144120-4f64-4fa7-8cb0-dd2fe5a1f5f8)
+<img width="905" height="542" alt="image" src="https://github.com/user-attachments/assets/696e385f-3781-4a25-b28c-839469809b74" />
