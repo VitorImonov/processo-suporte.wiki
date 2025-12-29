@@ -85,13 +85,15 @@ Antes de qualquer alteração:
 
 ## 4. Execução do Chamado
 --- 
-Os arquivos devem ser acessados através do software filezilla e editados pelo vscode.
-1 - Ideia, caso seja possivel devesse clonar o repositório realizar as alterações e enviar novamente o chamado
-2 - cASO
+O acesso aos arquivos pode ser realizado via FileZilla, e as edições devem ser feitas utilizando o Visual Studio Code (VS Code), Sublime Text ou outro editor de código compatível.
 
-## 4. Definição e Execução de Casos de Teste
+No entanto, o uso direto do FileZilla para edição não é considerado uma boa prática. Sempre que viável, recomenda-se clonar o repositório do projeto, realizar as alterações em ambiente local e, ao concluir o chamado, submeter as atualizações diretamente pelo GitHub.
 
-### 4.1 Definição dos testes
+As modificações devem ser realizadas em um ambiente local, utilizando o XAMPP para a criação de um servidor na própria máquina. Esta Wiki possui uma seção específica que descreve como configurar e utilizar o XAMPP. Consulte a página correspondente para mais detalhes.
+
+## 5. Definição e Execução de Casos de Teste
+
+### 5.1 Definição dos testes
 Os testes devem cobrir, no mínimo:
 
 - Fluxo principal da funcionalidade  
@@ -100,7 +102,7 @@ Os testes devem cobrir, no mínimo:
 
 ---
 
-### 4.2 Execução dos testes
+### 5.2 Execução dos testes
 - Executar testes manuais e/ou automatizados  
 - Registrar resultados e evidências  
 
@@ -110,14 +112,14 @@ Os testes devem cobrir, no mínimo:
 
 ---
 
-### 4.3 Documentação dos testes
+### 5.3 Documentação dos testes
 - Registrar os casos de teste executados  
 - Indicar o resultado final  
 - Anexar evidências (prints, logs, etc.), quando aplicável  
 
 ---
 
-## 5. Envio para Validação do Atendimento
+## 6. Envio para Validação do Atendimento
 
 Após a aprovação dos testes, o chamado deve ser enviado ao atendimento contendo:
 
@@ -127,7 +129,7 @@ Após a aprovação dos testes, o chamado deve ser enviado ao atendimento conten
 
 ---
 
-## 6. Validação do Atendimento
+## 7. Validação do Atendimento
 
 O atendimento valida a entrega conforme o cenário do cliente.
 
@@ -139,7 +141,7 @@ O atendimento valida a entrega conforme o cenário do cliente.
 
 ---
 
-## 7 .Encerramento do Chamado
+## 8 .Encerramento do Chamado
 
 O chamado é encerrado somente após:
 
