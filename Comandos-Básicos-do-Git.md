@@ -1,5 +1,3 @@
-# Comandos Básicos do Git
-
 Este guia apresenta os comandos básicos do Git utilizados no projeto.  
 O Git é usado apenas como **controle de versão**, sem dependência de GitHub ou plataformas similares.
 
