@@ -91,7 +91,16 @@ Depois de configurar, clique em **Conectar** e o diretório raiz do servidor ser
 
 <img width="905" height="542" alt="image" src="https://github.com/user-attachments/assets/696e385f-3781-4a25-b28c-839469809b74" />
 
+---
 
+## Exportando Listas de Sites
+
+Em alguns casos, é necessário exportar ou importar a lista de FTPs salvos.
+Para isso, clique na opção **Arquivo > Exportar ou Importar**.
+
+Este repositório contém um arquivo com uma lista de diversos FTPs atualmente ativos, que pode ser utilizado como base sempre que necessário. Caso queira exportar um arquivo XML, apenas selecione a opção **Exportar Entradas do Gerenciador de Sites**. Se quiser importar selecione o arquivo na janela de seleção do sistema.
+
+---
 ## Documentação Completa
 
 A documentação oficial do FileZilla, incluindo guias de uso rápido e instruções detalhadas, pode ser acessada no link abaixo:
